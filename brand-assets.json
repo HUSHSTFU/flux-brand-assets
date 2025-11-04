@@ -1,0 +1,15 @@
+{
+  "brand_id": "flux-lab",
+  "name": "Flux Aesthetic Lab",
+  "colors": [
+    { "name": "Ink", "hex": "#0B0B0D" },
+    { "name": "Bone", "hex": "#EAEAEA" },
+    { "name": "Neon Coral", "hex": "#FF5A5F" },
+    { "name": "Cyan Pulse", "hex": "#00D1FF" }
+  ],
+  "fonts": ["Inter", "Space Grotesk"],
+  "logos": [
+    { "role": "primary", "url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/flux-brand-assets/main/logos/logo-dark.svg" },
+    { "role": "light", "url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/flux-brand-assets/main/logos/logo-light.svg" }
+  ]
+}
